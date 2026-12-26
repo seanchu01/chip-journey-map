@@ -8,7 +8,7 @@
 
 ## 引用數字之前
 
-- **「2025 大搬家」裡的 2024 年數字還在核對。** 網頁上有標示。2025 年已和中國海關原始資料核對，主要來源國的全年數字差距在 1.2% 以內。
+- **「2025 大搬家」用的是中國申報的進口。** 其他幾幕用的是調和過買賣雙方紀錄的 BACI，兩者不能接成同一條趨勢。2025 年 5 月的轉折和原產地填法改變的時間吻合，但只看時間不能當作證明。
 - **公司依營收排序，不是依它在那條貿易流裡的交易額。** 各國都沒有公布這麼細的公司資料。
 - **買方和賣方名單不完整。** 只收公開來源有具名的關係。空白代表沒查到，不代表沒有交易。
 - **每筆資料的可靠程度不同，都有標示。** 公司文件、媒體報導和分析師估計分開標。分析師估計是從新聞轉述讀到的，沒有讀到原始報告。
@@ -22,8 +22,8 @@
 | 用途 | 來源 |
 |---|---|
 | 2017–2024 年貿易流向 | [CEPII BACI](https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html) HS17，202601 版，採 Etalab Open Licence 2.0。參考文獻：Gaulier, G. and Zignago, S. (2010), *BACI: International Trade Database at the Product-Level. The 1994-2007 Version*, CEPII Working Paper 2010-23 |
-| 2024、2025 年中國晶片進口 | 來源：[UN Comtrade](https://comtradeplus.un.org/) |
-| 2025 年中國逐月進口 | [中國海關總署](http://stats.customs.gov.cn/)，HS 8542 |
+| 2024 年中國晶片進口、美國對中國出口 | 來源：[UN Comtrade](https://comtradeplus.un.org/)。2024 年進口已和中國海關的人民幣金額核對 |
+| 2025 年中國晶片進口 | [中國海關總署](http://stats.customs.gov.cn/)，HS 8542 |
 | 台灣公司營收 | [台灣證券交易所](https://openapi.twse.com.tw/)、[櫃買中心](https://www.tpex.org.tw/openapi/) |
 | 單筆交易公告 | 台灣[公開資訊觀測站](https://mops.twse.com.tw/)、韓國 [DART](https://dart.fss.or.kr/) |
 | 買賣方和其他公司資料 | 年報、供應商名單和新聞報導，網頁上每筆旁邊有連結 |

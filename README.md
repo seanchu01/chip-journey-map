@@ -8,7 +8,7 @@ An animated map of the trade behind a computer chip. It follows six stages, from
 
 ## Before you quote a number
 
-- **The 2024 figures in the 2025 view are still being checked** against China Customs, and the page says so. The 2025 figures have been checked: full-year totals for the main countries are within 1.2% of China Customs' own data.
+- **The 2025 view shows imports as China reported them.** The other views use BACI, which reconciles both sides of each trade, so the two should not be joined into one trend. The turn in May 2025 matches a change in how origin is declared, but the timing alone is not proof.
 - **Companies are ranked by revenue, not by what they ship on a route.** No country publishes trade by company in that detail.
 - **Buyers and suppliers are incomplete.** Only relationships named in a public source are listed. A blank means nothing was found, not that no trade exists.
 - **Labels show how solid each item is.** Company filings, media reports and analyst estimates are marked separately. Analyst estimates were read in news reports, not in the original research.
@@ -22,8 +22,8 @@ The full list is at the bottom of the page, under limits and sources.
 | Used for | Source |
 |---|---|
 | Trade flows, 2017–2024 | [CEPII BACI](https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html), HS17, version 202601, under the Etalab Open Licence 2.0. Reference: Gaulier, G. and Zignago, S. (2010), *BACI: International Trade Database at the Product-Level. The 1994-2007 Version*, CEPII Working Paper 2010-23 |
-| China's chip imports, 2024 and 2025 | Source: [UN Comtrade](https://comtradeplus.un.org/) |
-| China's monthly imports, 2025 | [General Administration of Customs of China](http://stats.customs.gov.cn/), HS 8542 |
+| China's chip imports, 2024, and US exports to China | Source: [UN Comtrade](https://comtradeplus.un.org/). The 2024 imports were checked against China Customs data in yuan |
+| China's chip imports, 2025 | [General Administration of Customs of China](http://stats.customs.gov.cn/), HS 8542 |
 | Company revenue in Taiwan | [Taiwan Stock Exchange](https://openapi.twse.com.tw/) and [Taipei Exchange](https://www.tpex.org.tw/openapi/) |
 | Single deals | [Market Observation Post System](https://mops.twse.com.tw/) (Taiwan) and [DART](https://dart.fss.or.kr/) (South Korea) |
 | Buyers, suppliers and other company facts | Annual reports, supplier lists and news reports, linked next to each item on the page |
