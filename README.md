@@ -25,10 +25,13 @@ The full list is at the bottom of the page, under limits and sources.
 | China's chip imports, 2024, and US exports to China | Source: [UN Comtrade](https://comtradeplus.un.org/). The 2024 imports were checked against China Customs data in yuan |
 | China's chip imports, 2025 | [General Administration of Customs of China](http://stats.customs.gov.cn/), HS 8542 |
 | Company revenue in Taiwan | [Taiwan Stock Exchange](https://openapi.twse.com.tw/) and [Taipei Exchange](https://www.tpex.org.tw/openapi/) |
-| Single deals | [Market Observation Post System](https://mops.twse.com.tw/) (Taiwan) and [DART](https://dart.fss.or.kr/) (South Korea) |
+| Equipment purchases by listed companies in Taiwan, 2026 | Source: [Market Observation Post System](https://mops.twse.com.tw/mops/#/web/t05st01) (MOPS, 公開資訊觀測站), material information filings |
+| Supply contracts of listed companies in South Korea, 2026 | Source: [DART](https://dart.fss.or.kr/), Financial Supervisory Service |
 | Buyers, suppliers and other company facts | Annual reports, supplier lists and news reports, linked next to each item on the page |
 | Exchange rates | [Federal Reserve G.5](https://www.federalreserve.gov/releases/g5/20261001/), average of July to September 2026 |
 | Map outlines | [Natural Earth](https://www.naturalearthdata.com/) via world-atlas, and [taiwan-atlas](https://github.com/dkaoster/taiwan-atlas) |
+
+Every single deal on the page names its source. Taiwanese deals give the stock code, filing date and item number for that day, so the original can be found on MOPS. Korean deals give the DART receipt number and a link. Only the largest filing for each buyer and seller is shown, with the number of filings noted. If you publish one of these sources and want something corrected or removed, please open an issue.
 
 The repository holds only the totals and largest flows drawn on the map, not the original trade databases.
 

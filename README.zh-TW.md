@@ -25,10 +25,13 @@
 | 2024 年中國晶片進口、美國對中國出口 | 來源：[UN Comtrade](https://comtradeplus.un.org/)。2024 年進口已和中國海關的人民幣金額核對 |
 | 2025 年中國晶片進口 | [中國海關總署](http://stats.customs.gov.cn/)，HS 8542 |
 | 台灣公司營收 | [台灣證券交易所](https://openapi.twse.com.tw/)、[櫃買中心](https://www.tpex.org.tw/openapi/) |
-| 單筆交易公告 | 台灣[公開資訊觀測站](https://mops.twse.com.tw/)、韓國 [DART](https://dart.fss.or.kr/) |
+| 2026 年台灣上市櫃公司設備採購公告 | 來源：[公開資訊觀測站](https://mops.twse.com.tw/mops/#/web/t05st01)「重大訊息」 |
+| 2026 年韓國上市公司供貨合約公告 | 來源：韓國金融監督院 [DART](https://dart.fss.or.kr/) |
 | 買賣方和其他公司資料 | 年報、供應商名單和新聞報導，網頁上每筆旁邊有連結 |
 | 匯率 | [美國聯準會 G.5](https://www.federalreserve.gov/releases/g5/20261001/)，2026 年 7 到 9 月平均 |
 | 地圖輪廓 | [Natural Earth](https://www.naturalearthdata.com/)（經由 world-atlas）、[taiwan-atlas](https://github.com/dkaoster/taiwan-atlas) |
+
+網頁上每一筆單筆交易都標明來源。台灣的寫出股票代號、公告日期和當天第幾則，可以到公開資訊觀測站查到原文。韓國的附 DART 受理號和原文連結。每組買賣方只列金額最大的一則，並註明共有幾則。如果你是資料發布單位，希望更正或撤下內容，請開 issue 告訴我。
 
 這裡只放地圖上畫出來的總額和最大流向，沒有放原始貿易資料庫。
 

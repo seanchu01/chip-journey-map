@@ -22,10 +22,10 @@ def load():
     for r in rows("deals_tw.txt"):
         b,sub,s,n,d,sn,a,z,c,v=r[:10]; it=IT[r[10] if len(r)>10 else ""]
         o.append((b,s,it[0]+(f"（子公司{sub}採購）" if sub else ""),it[1]+(f" (bought by {SUB[sub]})" if sub else ""),iso(d),iso(a),iso(z),c,float(v),int(n),
-          f"公開資訊觀測站，{CODE[b]}，{d} 第 {sn} 則",f"Taiwan MOPS, {CODE[b]}, {iso(d)}, item {sn}","https://mops.twse.com.tw/mops/#/web/t05st01"))
+          f"公開資訊觀測站，代號 {CODE[b]}，{d} 第 {sn} 則",f"Taiwan MOPS, code {CODE[b]}, {iso(d)}, item {sn}","https://mops.twse.com.tw/mops/#/web/t05st01"))
     # 買方|賣方|則數|公告日|開始|結束|韓元|品項中|品項英|受理號
     if os.path.exists(os.path.join(HERE,"deals_kr.txt")):
         for b,s,n,d,a,z,v,iz,ie,no in rows("deals_kr.txt"):
-            o.append((b,s,iz,ie,d,a,z,"KRW",float(v),int(n),"韓國 DART 公告原文","Korea DART filing","https://dart.fss.or.kr/dsaf001/main.do?rcpNo="+no))
+            o.append((b,s,iz,ie,d,a,z,"KRW",float(v),int(n),f"韓國 DART，{d}，受理號 {no}",f"Korea DART, {d}, receipt no. {no}","https://dart.fss.or.kr/dsaf001/main.do?rcpNo="+no))
     assert len({q[:2] for q in o})==len(o); return o
 def build(ref): return [[ref(b),ref(s),iz,ie,d,a,z,c,round(v/1e9,4),round(v/FX[c]/1e6,1),n,sz,se,u] for b,s,iz,ie,d,a,z,c,v,n,sz,se,u in sorted(load(),key=lambda q:-q[8]/FX[q[7]])]
