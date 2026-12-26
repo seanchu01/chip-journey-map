@@ -1,5 +1,5 @@
 """產生「2025 來源大搬家」畫面的資料。用法：python build_shift.py <試算資料夾> shift.json
-年資料：UN Comtrade，中國申報的 HS 8542 進口，依原產地。月資料：逐月_四國.csv。單位十億美元（月資料為億美元）。
+年資料：UN Comtrade，中國申報的 HS 8542 進口，依原產地。月資料：逐月_四國.csv（2024 年 UN Comtrade；2025 年中國海關總署）。單位十億美元（月資料為億美元）。
 「製造為主／封裝為主」是依產業概況分的，不是官方分類。"""
 import sys, json, csv, pathlib
 H = pathlib.Path(sys.argv[1])
