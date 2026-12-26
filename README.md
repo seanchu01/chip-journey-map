@@ -37,7 +37,7 @@ The repository holds only the totals and largest flows drawn on the map, not the
 
 ## Use it
 
-Open `web/index.html` in a browser. There is nothing to install. Links can set the language and the view: `#en`, `#zh`, `#en-2025`, `#en-taiwan`.
+Open `web/index.html` in a browser. There is nothing to install. **Copy link** shares the exact view: stage, trade flow, year, company and language. Short links also work: `#en-2025`, `#zh-2025`, `#en-taiwan`.
 
 To change the page, edit `src/template.html` or the JSON files, then run:
 
