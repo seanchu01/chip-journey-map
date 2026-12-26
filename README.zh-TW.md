@@ -1,0 +1,51 @@
+# 一顆晶片的環球旅程
+
+**[打開互動地圖](https://seanchu01.github.io/chip-journey-map/#zh)** · [English README](README.md)
+
+這是一張會動的世界地圖，畫出一顆晶片背後的國際貿易。它從石英走到晶片，共六個階段，接著看 2017 到 2024 年的晶片貿易變化、俄羅斯的晶片從哪裡來，以及 2025 年中國進口紀錄的大轉折。點一條貿易流，或放大台灣，可以看到有哪些公司，以及它們向誰買、賣給誰。
+
+![地圖的晶片階段](docs/screenshot-en.png)
+
+## 引用數字之前
+
+- **2025 年的數字還在核對。** 網頁上那一幕有標示。2025 年的逐月數字來自大學月報引用的中國海關資料，還沒和中國海關原始資料核對。
+- **公司依營收排序，不是依它在那條貿易流裡的交易額。** 各國都沒有公布這麼細的公司資料。
+- **買方和賣方名單不完整。** 只收公開來源有具名的關係。空白代表沒查到，不代表沒有交易。
+- **每筆資料的可靠程度不同，都有標示。** 公司文件、媒體報導和分析師估計分開標。分析師估計是從新聞轉述讀到的，沒有讀到原始報告。
+- **「台灣」用的是「其他亞洲」這個代碼**，內容幾乎都是台灣。它的 2024 年晶片出口比申報值高約 35%，看趨勢比看單一金額可靠。
+- **同一顆晶片可能被計算多次**，因為製造、封裝、測試之間常要跨國運送。
+
+完整的限制和來源在網頁最下方。
+
+## 資料來源
+
+| 用途 | 來源 |
+|---|---|
+| 2017–2024 年貿易流向 | [CEPII BACI](https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html) HS17，202601 版，採 Etalab Open Licence 2.0。參考文獻：Gaulier, G. and Zignago, S. (2010), *BACI: International Trade Database at the Product-Level. The 1994-2007 Version*, CEPII Working Paper 2010-23 |
+| 2024、2025 年中國晶片進口 | 來源：[UN Comtrade](https://comtradeplus.un.org/) |
+| 2025 年中國逐月進口 | [對外經濟貿易大學](https://delab.uibe.edu.cn/)月報，引用中國海關 |
+| 台灣公司營收 | [台灣證券交易所](https://openapi.twse.com.tw/)、[櫃買中心](https://www.tpex.org.tw/openapi/) |
+| 單筆交易公告 | 台灣[公開資訊觀測站](https://mops.twse.com.tw/)、韓國 [DART](https://dart.fss.or.kr/) |
+| 買賣方和其他公司資料 | 年報、供應商名單和新聞報導，網頁上每筆旁邊有連結 |
+| 匯率 | [美國聯準會 G.5](https://www.federalreserve.gov/releases/g5/20261001/)，2026 年 7 到 9 月平均 |
+| 地圖輪廓 | [Natural Earth](https://www.naturalearthdata.com/)（經由 world-atlas）、[taiwan-atlas](https://github.com/dkaoster/taiwan-atlas) |
+
+這裡只放地圖上畫出來的總額和最大流向，沒有放原始貿易資料庫。
+
+## 使用方式
+
+用瀏覽器打開 `web/index.html` 就能看，不用安裝。網址可以指定語言和畫面：`#zh`、`#en`、`#zh-2025`、`#zh-taiwan`。
+
+要修改網頁，先改 `src/template.html` 或 JSON 資料檔，再執行：
+
+```
+sh src/build.sh
+```
+
+各檔案的用途見[英文說明](README.md#use-it)。
+
+## 授權
+
+程式採 [MIT 授權](LICENSE)。原始統計、公告和報導的權利屬於發布單位。地圖輪廓的授權見 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
+
+這是獨立製作的專案，和地圖上的公司或機構沒有關係，內容也不是投資建議。

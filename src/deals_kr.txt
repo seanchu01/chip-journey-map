@@ -1,0 +1,25 @@
+# DART「단일판매ㆍ공급계약체결」2026 年公告。每組買賣方只留金額最大的一則。金額未稅。
+# 買方|賣方|這組買賣方 2026 年查到的則數|公告日|合約開始|結束|韓元|品項中|品項英|受理號
+hynix|hanmi|2|2026-06-08|2026-06-08|2026-09-02|44200000000|HBM4 用熱壓鍵合機（TC Bonder 4.5 Griffin）|HBM4 TC bonders (TC Bonder 4.5 Griffin)|20260608800436
+semco|hanmi|1|2026-10-06|2026-10-02|2027-12-17|24480000000|AI 晶片基板用切割與檢測設備|Sawing and vision equipment for AI chip substrates|20261006800023
+hynix|tes|9|2026-03-13|2026-03-12|2026-11-04|48500000000|半導體製造設備|Chipmaking equipment|20260313900104
+hynix|dit|5|2026-12-11|2026-12-10|2028-01-26|47880000000|半導體製造設備|Chipmaking equipment|20261211900295
+samsung|yc|6|2026-08-27|2026-08-26|2027-06-30|162150000000|記憶體晶圓測試機|Memory wafer testers|20260827900217
+samsung|di|6|2026-06-10|2026-06-09|2026-12-31|72488520000|半導體測試設備|Semiconductor test equipment|20260610800150
+hynix|unitest|5|2026-12-21|2026-12-18|2027-06-15|35640000000|HBM4 晶圓測試機|HBM4 wafer testers|20261221900126
+mu|unitest|1|2026-11-26|2026-11-25|2027-03-20|12307107208|第六代固態硬碟測試機（印度廠）|Gen 6 SSD testers (India plant)|20261126900132
+hynix|kctech|3|2026-11-16|2026-11-16|2027-06-25|69895510000|半導體製造設備|Chipmaking equipment|20261116801609
+samsung|kctech|3|2026-08-12|2026-08-11|2027-06-30|40160000000|半導體製造設備|Chipmaking equipment|20260812800281
+samsung|exicon|6|2026-07-10|2026-07-07|2026-12-31|49850000000|CLT 與固態硬碟測試機|CLT and SSD testers|20260710900182
+samsung|neosem|3|2026-07-08|2026-07-07|2026-12-31|8600000000|記憶體測試機|Memory testers|20260708900160
+mu|techwing|5|2026-09-29|2026-04-13|2026-11-06|22863276800|半導體測試設備（馬來西亞廠，更正後）|Semiconductor test equipment (Malaysia plant, amended filing)|20260929900917
+samsung|techwing|2|2026-08-13|2026-05-18|2026-10-30|9720000000|HBM 測試設備|HBM test equipment|20260813900654
+hynix|nextin|2|2026-10-06|2026-10-03|2027-11-25|25440000000|晶圓檢測系統|Wafer inspection systems|20261006900146
+samsung|auros|1|2026-01-26|2024-07-25|2026-12-31|4800000000|量測設備|Metrology equipment|20260126900799
+samsung|sti|4|2026-12-07|2026-12-03|2027-04-05|96488840000|半導體製造設備|Chipmaking equipment|20261207900249
+samsung|yest|7|2026-06-04|2026-06-02|2027-12-30|22818600000|半導體製造設備（NEOCON）|Chipmaking equipment (NEOCON)|20260604900170
+samsung|shinsung|1|2026-07-16|2026-07-15|2027-02-20|15588000000|平澤 P5 廠無塵室產品|Cleanroom products for the P5 fab|20260716800457
+samsung|protec|1|2026-11-20|2026-11-19|2027-09-30|23410000000|半導體製造設備|Chipmaking equipment|20261120900191
+hynix|pemtron|1|2026-07-15|2025-09-05|2026-07-31|10020000000|半導體檢測設備|Semiconductor inspection equipment|20260715900671
+mu|pemtron|2|2026-06-23|2026-06-22|2027-04-30|4998703500|半導體檢測設備（馬來西亞廠）|Semiconductor inspection equipment (Malaysia plant)|20260623900177
+hynix|qualitas|1|2026-11-12|2026-03-17|2027-03-16|3921995880|晶片設計智財授權|Chip design IP license|20261112900830
